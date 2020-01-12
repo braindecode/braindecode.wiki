@@ -6,6 +6,7 @@ Code Sprint (Jan 2020)
 - **Project Board:** https://github.com/braindecode/braindecode/projects/1
 - **Gitter channel:** https://gitter.im/braindecodechat
 - **Kickoff presentation:** https://docs.google.com/presentation/d/1K9Sg3z1FzFkmwedzGE0ONGWA1gb9ubFLQzhHcmFeuAU/edit#slide=id.g6d806579e1_0_2
+- **High-Level Doc Old Braindecode**: https://github.com/braindecode/braindecode/wiki/High-Level-Doc-Old-Braindecode
 
 Schedule:
 
