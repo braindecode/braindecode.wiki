@@ -4,7 +4,7 @@ Code Sprint (Jan 2020)
 - **Location:** Inria, 1 Rue Honoré d'Estienne d'Orves, 91120 Palaiseau (https://goo.gl/maps/8P8afn48MiCjXxkXA)
 - **Dates:** Monday, 13th January -- Friday, 17th January 2020
 - **Project Board:** https://github.com/braindecode/braindecode/projects/1
-- **Gitter channel:** http://gitter.im/braindecode/braindecode
+- **Gitter channel:** https://gitter.im/braindecodechat
 - **Kickoff presentation:** https://docs.google.com/presentation/d/1K9Sg3z1FzFkmwedzGE0ONGWA1gb9ubFLQzhHcmFeuAU/edit#slide=id.g6d806579e1_0_2
 
 Schedule:
