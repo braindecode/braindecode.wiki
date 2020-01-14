@@ -2,6 +2,9 @@
 Labels
 * (multi-label) categorical/continuous (classification/regression)
 * Per-trial/per-timestep
+* Multiple Targets (speed precision)
+* Conflicting Labels from multiple raters
+* Non-EEG channels (should be fine, may get resampled to same resolution)
 
 Temporal Aspects:
 * Single (temporal) prediction training / multiple (temporal) prediction training
