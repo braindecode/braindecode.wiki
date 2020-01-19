@@ -14,20 +14,20 @@ Schedule:
 
 People present (to be confirmed):
 
-- Alexandre   Gramfort    Inria
-- Hubert  Banville    Inria
-- Maarten De Vos  Oxford / Leuven
-- Huy     Phan    Kent
-- Amir    Ansari  Leuven
-- Paul    Bouchequet  Hotel Dieu
-- Tonio   Ball    Uni Freiburg
-- Cédric  Gouy-Pailler    CEA LIST
-- Jesse   Read    IPP LIX
-- Lukas   Gemein  Uni Freiburg
-- Denis   Engemann    Inria
-- David   Sabbagh 
-- Sylvain Chevallier  Versailles
-- Schirrmeister   Robin   Uni Freiburg
-- Rouanne Vincent CEA Clinatec
-- Sliwowski   Maciej  CEA LIST
-- Simon   Brandt  Uni Freiburg
+- Alexandre   Gramfort,    Inria
+- Hubert  Banville,    Inria
+- Maarten De Vos, KU Leuven
+- Amir    Ansari, KU  Leuven
+- Paul    Bouchequet,  Hotel Dieu
+- Tonio   Ball,    Uni Freiburg
+- Cédric  Gouy-Pailler,    CEA LIST
+- Jesse   Read,    IPP LIX
+- Lukas   Gemein,  Uni Freiburg
+- Denis   Engemann,    Inria
+- David   Sabbagh, Inria 
+- Sylvain Chevallier, Université de Versailles St-Quentin (UVSQ)
+- Robin Schirrmeister,   Uni Freiburg
+- Rouanne Vincent, CEA Clinatec
+- Sliwowski   Maciej,  CEA LIST
+- Simon   Brandt,  Uni Freiburg
+- Jean-Rémi King, CNRS
